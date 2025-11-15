@@ -1,0 +1,36 @@
+{
+    "transactions": [
+        {
+            "id": 1,
+            "date": "2025-11-14",
+            "amount": 25.5,
+            "type": "expense",
+            "category": "Food",
+            "description": "Lunch"
+        },
+        {
+            "id": 2,
+            "date": "2025-11-15",
+            "amount": 500,
+            "type": "income",
+            "category": "Salary",
+            "description": "Part-time job"
+        },
+        {
+            "id": 4,
+            "date": "today",
+            "amount": 40.0,
+            "type": "expense",
+            "category": "shopping",
+            "description": ""
+        },
+        {
+            "id": 5,
+            "date": "today",
+            "amount": 50.0,
+            "type": "expense",
+            "category": "shopping",
+            "description": ""
+        }
+    ]
+}
